@@ -30,7 +30,6 @@ svg.i{width:26px;height:26px;display:block}
 .karte .zeile{display:flex;gap:10px}.karte .zeile .btn{margin-top:0;min-width:0}.karte .zeile .btn:first-child{flex:1;width:auto}.karte .zeile .btn.b2{flex:none;width:62px;padding:0;display:grid;place-items:center}
 .infos{text-align:left;font-size:14px;line-height:1.5;max-height:56vh;overflow-y:auto}.infos b{color:#c22b5e}.infos p{margin:0 0 10px}
 .sprach{display:flex;gap:8px;margin:14px 0 4px}.sprach button{flex:1;min-height:50px;border-radius:16px;background:#efe3c8;color:#6b5a8e;font:400 19px "Lilita One",sans-serif}.sprach button.an{background:#ffc93c;color:#231447;box-shadow:0 4px 0 #d58a0c}
-@media(max-width:350px){.ware{grid-template-columns:44px minmax(0,1fr) 72px;gap:6px;padding:5px 6px}.ware>img{width:44px;height:44px}.fenster{padding:20px 14px}#dlg{padding-left:12px;padding-right:12px}#tipp{font-size:13px}#linfo{font-size:13px}}
 </style><script>
 // iPhone-App vom Home-Bildschirm: iOS zieht die Statusleiste manchmal von der Hoehe ab, dann bliebe unten ein leerer Streifen
 (()=>{const w=document.documentElement,mess=()=>{if(!navigator.standalone)return;const d=document.createElement('div');d.style.cssText='position:absolute;visibility:hidden;height:env(safe-area-inset-top)';w.append(d);const o=d.offsetHeight;d.remove();const fehlt=screen.height-innerHeight;
@@ -158,6 +157,7 @@ if(innerWidth<innerHeight&&o>15&&fehlt<=o+4){w.style.setProperty('--hoch',screen
 <symbol id="lupem" viewBox="0 0 24 24"><path d="M10 4H4V10M14 4H20V10M10 20H4V14M14 20H20V14" stroke="#fff6e2" stroke-width="2.800" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="lupep" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500" stroke="#fff6e2" stroke-width="2.800" fill="none"/><path d="M15.500 15.500L20.500 20.500M7.800 10.500H13.200M10.500 7.800V13.200" stroke="#fff6e2" stroke-width="2.600" stroke-linecap="round"/></symbol><symbol id="pausei" viewBox="0 0 24 24"><path d="M8 5V19M16 5V19" stroke="#fff6e2" stroke-width="4.400" stroke-linecap="round"/></symbol>
 <symbol id="schloss" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3" fill="currentColor"/><path d="M8 10V7a4 4 0 0 1 8 0V10" stroke="currentColor" stroke-width="2.800" fill="none"/></symbol>
 </defs></svg>
+<style>@media(max-width:350px){.ware{grid-template-columns:44px minmax(0,1fr) 72px;gap:6px;padding:5px 6px}.ware>img{width:44px;height:44px}.fenster{padding:20px 14px}#dlg{padding-left:12px;padding-right:12px}#tipp{font-size:13px}#linfo{font-size:13px}}</style>
 <script src="welt.js"></script>
 <script>
 // ===== Spielregeln (ohne Grafik) =====
